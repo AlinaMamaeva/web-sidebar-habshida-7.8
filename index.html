@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Side Bar</title>
+  </head>
+  <body>
+    <aside class="container">
+      <header class="header">
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__item">
+              <div class="icon-close">
+                <a href="#"><img src="logo/icon.svg" alt="close item x" /></a>
+              </div>
+              <a href="/#"
+                ><img src="logo/back.svg" alt="close item empty sercle"
+              /></a>
+            </li>
+            <li class="header__item header__item--logo">
+              <a href="/#"><img src="logo/Group.svg" alt="logo" /></a>
+            </li>
+            <li class="header__item header__item--search">
+              <a href="/#"><img src="logo/search.svg" alt="search item" /></a>
+            </li>
+          </ul>
+        </nav>
+        <!--header-nav-->
+      </header>
+
+      <main>
+        <div class="highlight"></div>
+        <nav class="main__menu">
+          <ul class="main__list">
+            <li class="main__item">Ремонт техники</li>
+            <li class="main__item">Услуги и сервисы</li>
+            <li class="main__item">Корпоративные клиентам</li>
+            <li class="main__item">Продовцам техники</li>
+            <li class="main__item">Партнерам</li>
+            <li class="main__item">Производителям</li>
+            <li class="main__item">Наши сервисные центры</li>
+            <li class="main__item">Контакты</li>
+          </ul>
+          <!---main__list-->
+        </nav>
+        <!--nav-main_menu-->
+      </main>
+      <footer class="footer">
+        <div class="footer__contacts">
+          <a class="footer__contact footer__contact--phone" href="#"
+            ><img src="logo/call.svg" alt="phone"
+          /></a>
+          <a class="footer__contact footer__contact--messege" href="#"
+            ><img src="logo/chat.svg" alt="message"
+          /></a>
+          <a class="footer__contact footer__contact--phone" href="#"
+            ><img src="logo/profile.svg" alt="profile"
+          /></a>
+        </div>
+        <!--footer__contacts-->
+
+        <address class="contact__info">
+          <a href="mailto:mail@cps.com" class="contact__email">mail@cps.com</a>
+          <a href="tel:+88008908900" class="contact__phone">8 800 890 8900</a>
+        </address>
+
+        <div class="lang-switcher">
+          <button class="lang-switcher__btn lang-switcher__btn--active">
+            RU
+          </button>
+          <button class="lang-switcher__btn">EN</button>
+          <button class="lang-switcher__btn">CH</button>
+        </div>
+      </footer>
+    </aside>
+    <!---aside-container-->
+  </body>
+</html>

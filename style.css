@@ -1,0 +1,146 @@
+@font-face {
+  font-family: "TTLakesNeueTrialMedium";
+  src: url(./font/TT\ Lakes\ Neue\ Trial\ Medium.ttf) format("truetype");
+  font-weight: normal;
+}
+@font-face {
+  font-family: "TTLakesNeueTrialExtraBold";
+  src: url(./font/TT\ Lakes\ Neue\ Trial\ ExtraBold.ttf) format("truetype");
+  font-weight: normal;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+body {
+  background-color: #fff;
+  line-height: 20px;
+  display: block;
+  font-family: "TTLakesNeueTrialMedium";
+}
+main {
+  flex: 1;
+}
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 320px;
+  height: 100vh;
+  padding: 23px 24px;
+  background: #fefeff;
+  letter-spacing: -0.2px;
+  font-weight: 500;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 16px 0px 52px 0px rgba(14, 24, 80, 0.2),
+    -2px 0px 4px 0px rgba(69, 79, 126, 0.02);
+  z-index: 1000;
+}
+
+.header__list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+}
+
+.header__list li:first-child {
+  position: relative;
+}
+.icon-close {
+  position: absolute;
+  top: 12px;
+  left: 11px;
+}
+
+.header__item--search {
+  margin-left: 80px;
+}
+
+.header__item--logo {
+  position: relative;
+  left: 15px;
+}
+.highlight {
+  width: 4px;
+  height: 32px;
+  background-color: #41f6d7;
+  position: relative;
+  right: 24.5px;
+  top: 50px;
+  border-radius: 0 10px 10px 0;
+}
+
+.main__menu {
+  width: 222px;
+
+  color: #1b1c21;
+}
+.main__list {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 26px;
+}
+
+.main__list li:first-child {
+  color: #7e7e82;
+}
+.main__list li {
+  color: #1b1c21;
+}
+.main__list li:hover {
+  cursor: pointer;
+  color: #7e7e82;
+}
+
+.footer__contacts {
+  padding-top: 20px;
+  margin-top: auto;
+  display: flex;
+
+  gap: 16px;
+}
+
+.contact__info a {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  margin-bottom: 12px;
+  color: #1b1c21;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.contact__phone {
+  font-family: "TTLakesNeueTrialExtraBold";
+  font-size: 24px;
+}
+
+.lang-switcher {
+  margin-top: 40px;
+  width: 87px;
+}
+.lang-switcher__btn {
+  border: none;
+  cursor: pointer;
+  background-color: #fff;
+  display: inline-block;
+  margin-left: 5px;
+  font-weight: 500;
+}
+.lang-switcher__btn:hover {
+  color: #7e7e82;
+}
+.lang-switcher__btn--active {
+  color: #7e7e82;
+}
